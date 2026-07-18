@@ -1,0 +1,6 @@
+{
+  "name": "AI Travel Planner Assistant",
+  "description": "An expert AI travel planner that creates personalized, highly-detailed itineraries, budget breakdowns, custom packing lists, and visual expense trackers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
